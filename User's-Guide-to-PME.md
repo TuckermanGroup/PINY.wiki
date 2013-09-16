@@ -44,19 +44,20 @@ respa_steps_lrf = 1
    
 ## Using PME with RESPA ##
 
-respa_steps_lrf > 1
+`respa_steps_lrf > 1`
 
-1. If \ewald_respa_pme_on{off} is chosen, this is equivalent
-   to choosing ewald_respa_kmax = ewald_kmax. The full reciprocal
+1. If `\ewald_respa_pme_on{off}` is chosen, this is equivalent
+   to choosing `ewald_respa_kmax = ewald_kmax`. The full reciprocal
    space energy is calculated respa_steps_lrf times per time step.
-2. If \ewald_respa_pme_on{on} is chosen with ewald_respa_kmax=0,
+2. If `\ewald_respa_pme_on{on}` is chosen with `ewald_respa_kmax=0`,
    the full reciprocal space energy is calculated once per time step.
-3. Adjust the parameters \respa_steps_lrf{}
-                         \ewald_respa_kmax_pme{}
-                         \ewald_respa_interp_pme{}
-                         \ewald_respa_kmax{})
+3. Adjust the parameters
+   * `\respa_steps_lrf{}`
+   * `\ewald_respa_kmax_pme{}`
+   * `\ewald_respa_interp_pme{}`
+   * `\ewald_respa_kmax{}`
    to achieve the desired level of energy conservation with
    the smallest cpu time. (See the optimization guide).
    I am not sure what is going to work the best here.
    However, it looks like the PME is pretty fast 
-   and just like keeping \ewald_respa_pme_on{off} should work fairly well.
+   and just like keeping `\ewald_respa_pme_on{off}` should work fairly well.
