@@ -15,7 +15,7 @@ even number greater than or equal to 4.
 * `\ewald_kmax_pme{7}` Determines the PME grid spacing, `>=\ewald_kmax{}`.
 * `\ewald_interp_pme{4}` The order of the PME interpolation, `>=4` and even.
 
-### Respa parameters ###
+### RESPA parameters ###
 
 * `\ewald_respa_pme_on{on}` Turn on RESPA PME.
 * `\ewald_respa_kmax_pme{7}` Determines the RESPA PME grid spacing, `>=\ewald_respa_kmax{}`.
