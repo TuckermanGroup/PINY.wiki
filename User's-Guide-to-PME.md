@@ -4,7 +4,7 @@
 
 The particle mesh ewald method (PME) generates an approximation to the 
 structure factor and hence the reciprocal space part of the ewald summation
-energy using a spline interpolation and an FFT.  There are two
+energy using a spline interpolation and an FFT. There are two
 parameters that determine the accuracy of the approximation,
 the order of the spline interpolation and grid spacing of the FFT.
 These two parameters must be adjusted to achieve the highest accuracy
@@ -13,29 +13,28 @@ even number greater than or equal to 4.
  
 ### Standard parameters ###
 
-* \ewald_pme_on{on}       Turn on PME
-* \ewald_kmax_pme{7}      Determines the PME grid spacing, >=\ewald_kmax{}
-* \ewald_interp_pme{4}    The order of the PME interpolation, >=4 and even
+* `\ewald_pme_on{on}` Turn on PME.
+* `\ewald_kmax_pme{7}` Determines the PME grid spacing, `>=\ewald_kmax{}`.
+* `\ewald_interp_pme{4}` The order of the PME interpolation, `>=4` and even.
 
 ### Respa parameters ###
 
-* \ewald_respa_pme_on{on}     Turn on RESPA PME
-* \ewald_respa_kmax_pme{7}    Determines the RESPA PME grid spacing, >=\ewald_respa_kmax{}
-* \ewald_respa_interp_pme{4}  The order of the RESPA PME interpolation, >=4 and even
+* `\ewald_respa_pme_on{on}` Turn on RESPA PME.
+* `\ewald_respa_kmax_pme{7}` Determines the RESPA PME grid spacing, `>=\ewald_respa_kmax{}`.
+* `\ewald_respa_interp_pme{4}` The order of the RESPA PME interpolation, `>=4` and even.
 
 
 ## Using PME without RESPA ##
 
-respa_steps_lrf = 1
+`respa_steps_lrf = 1`
 
-1. Choose an \ewald_alpha{} and \ewald_kmax{} (see optimization manual)
-              (\ewald_alpha{} = \ewald_kmax{} is a good choice).
-2. Use the debug option with ewald_pme{off}:
-    a) Get the timing for the standard ewald routine and record vrecip. 
-    b) Check the accuracy of vrecip by doubling ewald_kmax and
+1. Choose an `\ewald_alpha{}` and `\ewald_kmax{}` (see optimization manual). `\ewald_alpha{} = \ewald_kmax{}` is a good choice.
+2. Use the debug option with `\ewald_pme{off}`:
+    1. Get the timing for the standard ewald routine and record vrecip. 
+    2. Check the accuracy of vrecip by doubling ewald_kmax and
        running the code again.
-3. Use the debug option with ewald_pme{on} and the desired
-   \ewald_alpha{} and \ewald_kmax{}.
+3. Use the debug option with `\ewald_pme{on}` and the desired
+   `\ewald_alpha{}` and `\ewald_kmax{}`.
    a) Adjust kmax_pme and interp_pme to obtain the same accuracy
       as the standard ewald routine for vrecip. kmax_pme is greater or equal
       to kmax_ewald and interp_pme >=4.
@@ -52,10 +51,12 @@ respa_steps_lrf = 1
 2. If `\ewald_respa_pme_on{on}` is chosen with `ewald_respa_kmax=0`,
    the full reciprocal space energy is calculated once per time step.
 3. Adjust the parameters
+
    * `\respa_steps_lrf{}`
    * `\ewald_respa_kmax_pme{}`
    * `\ewald_respa_interp_pme{}`
    * `\ewald_respa_kmax{}`
+
    to achieve the desired level of energy conservation with
    the smallest cpu time. (See the optimization guide).
    I am not sure what is going to work the best here.
