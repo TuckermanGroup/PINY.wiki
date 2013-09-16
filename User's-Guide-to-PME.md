@@ -1,5 +1,3 @@
-# User's Guide to PME #
-
 ## Intro ##
 
 The particle mesh ewald method (PME) generates an approximation to the 
