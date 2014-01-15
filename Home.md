@@ -6,3 +6,5 @@
 * [Empirical Force Fields](wiki/Empirical-Force-Fields)
 
 ## Developer Documentation
+
+* [Performance Measurement](wiki/Performance-Measurement)
