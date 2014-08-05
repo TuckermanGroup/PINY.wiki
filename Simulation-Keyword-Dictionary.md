@@ -16,7 +16,7 @@ A complete list of all commands employed including default
 values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 
-### Section `~sim_gen_def`
+## `~sim_gen_def`
 
 * `\simulation_typ{*md*,minimize,debug ...}`
 
@@ -86,7 +86,7 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
   number of processors requested for path-integral bead level parallelization.
 
 
-### Section `\~sim_run_def`
+## `~sim_run_def`
 
 * `\init_resmp_atm_vel{on,*off*}`
 
