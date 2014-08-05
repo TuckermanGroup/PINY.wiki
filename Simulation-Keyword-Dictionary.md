@@ -86,9 +86,74 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
   number of processors requested for path-integral bead level parallelization.
 
 
-### Section \~sim_run_def
+### Section `\~sim_run_def`
 
 * `\init_resmp_atm_vel{on,*off*}`
 
   If turned on, atomic velocities are initially sampled/resampled from a
-  Maxwell distribution.
+  Maxwell distribution
+
+* `\resmpl_frq_atm_vel{0}`
+
+  Atomic velocities are resampled with a frequency equal to the number in the
+  curly brackets. A zero indicates no resampling is to be done.
+
+
+* `\init_rescale_atm_vel{on,*off*}`
+
+  If turned on, atomic velocities are initially rescaled to preset temperature.
+
+* `\rescale_frq_atm_vel{0}`
+
+  Atomic velocities are rescaled to desired temperature with a frequency equal to
+  the number in the curly brackets. A zero indicates no resampling is to be
+  done.
+
+* `\init_rescale_atm_nhc{on,*off*}`
+
+  If turned on, atomic thermostat velocities are initially rescaled to preset
+  temperature.
+
+* `\zero_com_vel{yes,*no*}`
+
+  If set to yes, the center of mass velocity is initially set to 0.
+
+* `\respa_steps_lrf{0}`
+
+  Number of short time steps to be taken between long range force updates. A zero
+  indicates long range forces are updated every step.
+
+* `\respa_rheal{1}`
+
+  If `\respa_steps_lrf` is not zero, then the long range and short range forces
+  are both switched off in space with a switching function of healing length
+  given in the curly brackets.
+
+* `\respa_steps_torsion{0}`
+
+  Number of short time steps to be taken between updates of torsional forces. A
+  zero indicates torsional forces are updated every step.
+
+* `\respa_steps_intra{0}`
+
+  Number of short time steps to be taken between updates of /intermolcular/
+  forces. A zero indicates intermolecular forces are updated every step.
+
+* `\shake_tol{1.0e-6}`
+
+  Constraints not treated by the group constraint method are iterated to a
+  tolerance given in curly brackets.
+
+* `\rattle_tol{1.0e-6}`
+
+  Time derivative of constraints not treated by the group constraint method are
+  iterated to a tolerance given in curly brackets.
+
+* `\max_constrnt_iter{200}`
+
+  Maximum number of iterations to be performed on constraints before a warning
+  that the tolerance has not yet been reached is printed out and iteration stops.
+
+* `\group_con_tol{1.0e-6}`
+
+  Group constraint method is iterated to a tolerance given in curly brackets.
