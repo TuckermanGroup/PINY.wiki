@@ -1,4 +1,5 @@
-**Note:** This is taken from the TeX manual and should be updated to reflect the current state of the code.
+**Note:** This is taken from the TeX manual and should be updated to reflect
+the current state of the code.
 
 The following commands may be specified in the simulation setup file:
 
@@ -12,8 +13,8 @@ The following commands may be specified in the simulation setup file:
 * `~sim_cp_def`
 * `~sim_pimd_def`
 
-A complete list of all commands employed including default
-values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
+A complete list of all commands employed including default values are placed in
+the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 
 ## `~sim_gen_def`
@@ -58,8 +59,8 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 * `\time_step{1}`
 
-  Fundamental or smallest time step. If no multiple time step integration
-  is used, then this is *the* time step.
+  Fundamental or smallest time step. If no multiple time step integration is
+  used, then this is *the* time step.
 
 * `\temperature{300}`
 
@@ -67,13 +68,13 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
   velocity resampling, thermostatting, etc.
 
 * `\pressure{0}`
-  
+
   Pressure of system. Only used for simulations in the NPT ensembles.
 
 * `\num_proc_tot{1}`
-  
-  If running the code on a parallel platform, this keyword must be set
-  to the total number of processors requested.
+
+  If running the code on a parallel platform, this keyword must be set to the
+  total number of processors requested.
 
 * `\num_proc_forc{1}`
 
@@ -105,8 +106,8 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 * `\rescale_frq_atm_vel{0}`
 
-  Atomic velocities are rescaled to desired temperature with a frequency equal to
-  the number in the curly brackets. A zero indicates no resampling is to be
+  Atomic velocities are rescaled to desired temperature with a frequency equal
+  to the number in the curly brackets. A zero indicates no resampling is to be
   done.
 
 * `\init_rescale_atm_nhc{on,*off*}`
@@ -120,8 +121,8 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 * `\respa_steps_lrf{0}`
 
-  Number of short time steps to be taken between long range force updates. A zero
-  indicates long range forces are updated every step.
+  Number of short time steps to be taken between long range force updates. A
+  zero indicates long range forces are updated every step.
 
 * `\respa_rheal{1}`
 
@@ -152,7 +153,8 @@ values are placed in the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 * `\max_constrnt_iter{200}`
 
   Maximum number of iterations to be performed on constraints before a warning
-  that the tolerance has not yet been reached is printed out and iteration stops.
+  that the tolerance has not yet been reached is printed out and iteration
+  stops.
 
 * `\group_con_tol{1.0e-6}`
 
