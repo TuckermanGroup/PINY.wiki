@@ -1,5 +1,3 @@
-## Simulation Keyword Dictionary
-
 **Note:** This is taken from the TeX manual and should be updated to reflect the current state of the code.
 
 The following commands may be specified in the simulation setup file:
