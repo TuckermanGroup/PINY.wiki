@@ -451,7 +451,7 @@ the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
   Start the run by generating sum guess to the states, ...
 
-* `\cp_para_typ{hybrid,*full_g*}
+* `\cp_para_typ{hybrid,*full_g*}`
 
   Parallelize the g-vectors or use a hybrid state/g-vector scheme.
 
