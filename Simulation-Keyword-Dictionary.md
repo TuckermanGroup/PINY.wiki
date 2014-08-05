@@ -159,3 +159,169 @@ the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 * `\group_con_tol{1.0e-6}`
 
   Group constraint method is iterated to a tolerance given in curly brackets.
+
+
+## `~sim_nhc_def`
+
+* `\atm_nhc_tau_def{1000}`
+
+  Time scale (in femtoseconds) on which the thermostats should evolve.
+  Generally set to some characteristic time scale in the system.
+
+* `\init_resmp_atm_nhc{on,*off*}`
+
+  If turned on, atomic thermostat velocities will be initially resampled from a
+  Maxwell distribution.
+
+* `\atm_nhc_len{2}`
+
+  Number of elements in the thermostat chain.  Generally 2-4 is adequate.
+
+* `\respa_steps_nhc{2}`
+
+  Number of individual Suzuki/Yoshida factorizations to be employed in
+  integration of the thermostat variables. Only increase if energy conservation
+  not satisfactory with default value.
+
+* `\yosh_steps_nhc{1,*3*,5,7}`
+
+  Order of the Suzuki/Yoshida integration scheme for the thermostat variables.
+  Only increase if energy conservation not satisfactory with default value.
+
+* `\resmpl_atm_nhc{0}`
+
+  Atomic thermostat velocities will be resampled with a frequency specified in
+  the curly brackets.  A zero indicates no resampling of thermostat velocities.
+
+* `\respa_xi_opt{*1*,2,3,4}`
+
+  Depth of penetration of thermostat integration into multiple time step
+  levels.  Larger numbers indicate deeper penetration. A one indicates
+  thermostat variables are updated at the beginning and end of every step (XO
+  option).
+
+
+## `~sim_write_def`
+
+* `\sim_name{sim_input.out}`
+
+  A complete list of all commands specified and defaults used.
+
+* `\write_screen_freq{1}`
+
+  Output information to screen will be written with a frequency specified in
+  curly brackets.
+
+* `\write_dump_freq{1}`
+
+  The restart file of atomic coordinates and velocities, etc. will be written
+  with a frequency specified in curly brackets.
+
+* `\write_inst_freq{1}`
+
+  Instantaneous averages of energy, temperature, pressure, etc. will be written
+  to the instantaneous file with a frequency specified in curly brackets.
+
+* `\write_pos_freq{100}`
+
+  Atomic positions will be appended to the trajectory position file with a
+  frequency specified in curly brackets.
+
+* `\write_vel_freq{100}`
+
+  Atomic velocities will be appended to the trajectory velocity file with a
+  frequency specified in curly brackets.
+
+* `\sim_name{sim_input.out}`
+
+  Name of file containing all keywords, both user set a default.
+
+* `\out_restart_file{sim_restart.out}`
+
+  Name of the restart (dump) file containing final atomic coordinates and
+  velocities.
+
+* `\in_restart_file{sim_restart.in}`
+
+  Name of the file containing initial atomic coordinates and velocities for
+  this run.
+
+* `\instant_file{sim_instant.out}`
+
+  File to which instantaneous averages are to be written.
+
+* `\atm_pos_file{sim_atm_pos.out}`
+
+  Trajectory position file name.
+
+* `\atm_vel_file{sim_atm_vel.out}`
+
+  Trajectory force file name.
+
+* `\atm_force_file{sim_atm_force.out}`
+
+  Trajectory velocity file name.
+
+* `\conf_partial_file{sim_atm_pos_part.out}`
+
+  Partial trajectory position file name.
+
+* `\mol_set_file{sim_atm_mol_set.in}`
+
+  Name of file containing instructions on how to name and build molecules.
+  Detailed instructions on contents of this file given elsewhere.
+
+* `\write_force_freq{1000000}`
+
+  Atomic forces are written to the trajectory force file with a frequency
+  specified in the curly brackets.
+
+* `\screen_output_units{*au*,kcal_mol,kelvin}`
+
+  Output information is written to the screen in units specified in curly
+  brackets.
+
+* `\conf_file_format{*binary*,formatted}`
+
+  Trajectory files are written either in binary or formatted form.
+
+* `\conf_partial_limits{1,0}`
+
+  Two numbers specifying the first and last atoms to be written to the partial
+  trajectory position file.
+
+
+## ~sim_list_def
+
+* `\neighbor_list{no_list,*ver_list*,lnk_list}`
+
+  Type of neighbor list to use. Optimal scheme for most systems: `\ver_list`
+  with a `\lnk_lst` update type.
+
+* `\update_type{*lnk_lst*,no_list}`
+
+  Update the verlet list using either no list or a link list.
+
+* `\verlist_skin{1}`
+
+  Skin depth added to verlet list cutoff. Needs to be optimized between extra
+  neighbors added and average required update frequency.
+
+* `\brnch_root_list_opt{on,*off}`
+
+  If turned on, then the neighbor list is updated using the branch-root scheme.
+
+* `\brnch_root_list_skin{0}`
+
+  Skin depth added to the branch root list.
+
+* `\brnch_root_cutoff{1.112}`
+
+  Cutoff for branch root scheme.
+
+* `\lnk_cell_divs{7}`
+
+  Number of link cell divisions in each dimension. Needs to be optimized if
+  used either as list type or update type.
+
+
