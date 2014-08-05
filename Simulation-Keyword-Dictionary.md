@@ -325,3 +325,162 @@ the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
   used either as list type or update type.
 
 
+## `~sim_class_PE_def`
+
+* `\ewald_kmax{7}`
+
+  Maximum length of k-vectors used in evaluating Ewald summation for
+  electrostatic interactions.
+
+* `\ewald_alpha{7}`
+
+  Size of real-space damping (screening) parameter in Ewald sum.
+
+* `\ewald_respa_kmax{0}`
+
+  Maximum length of k-vectors used in long range force RESPA integration.
+
+* `\ewald_pme_opt{on,*off*}`
+
+  If turned on, then electrostatic interactions are evaluated using the smooth
+  particle mesh method. Its use is recommended.
+
+* `\ewald_kmax_pme{7}`
+
+  Maximum length of k-vectors used in evaluating Ewald summation for
+  electrostatic interactions via the smooth particle mesh method.
+
+* `\ewald_interp_pme{4}
+
+  Order of mesh interpolation in the smooth particle mesh Ewald method.
+
+* `\ewald_respa_pme_opt{on,*off*}`
+
+  If turned on, then long range force RESPA is used in conjunction with the
+  smooth particle mesh method.
+
+* `\ewald_respa_interp_pme{4}`
+
+  Order of mesh interpolation in the smooth particle mesh Ewald method used
+  with RESPA.
+
+* `\sep_VanderWaals{on,*off`}`
+
+  If turned on, then the VanderWaals component of the *inter*molecular
+  interaction energy is printed separately to screen.
+
+* `\inter_spline_pts{2000}`
+
+  Number of spline points used *inter*molecular interaction potential and
+  derivative.
+
+
+## `~sim_vol_def`
+
+* `\volume_tau{1000}`
+
+  Time scale of volume evolution under constant pressure (NPT_I or NPT_F) in
+  femtoseconds.
+
+* `\volume_nhc_tau{1000}`
+
+  Time scale of volume heat bath evolution under constant pressure in
+  femtoseconds.
+
+
+## `~sim_cp_def`
+
+* `\cp_e_e_interact{*on*,off}`
+
+  Electron-electron interactions can be turned off for 1e problems.
+
+* `\cp_dft_typ{*lda*,lsda,gga_lda,gga_lsda}`
+
+  Density function type where gga mean gradient corrections are on.
+
+* `\cp_vxc_typ{*pz_lda*,pw_lda,pz_lsda}`
+
+  Exchange correlation function type.
+
+* `\cp_ggax_typ{becke,pw91x,fila_1x,fil_2x,*off*}`
+
+  Gradient corrected exchange function type.
+
+* `\cp_ggac_typ{lyp,lypm1,pw91c,*off*}`
+
+  Gradient corrected correlation function type.
+
+* `\*cp_norb{full_ortho,norm_only,*off*}`
+
+  Non-orthogonal orbitals option (see Tuckerman-Hutter-Parr. papers).
+
+* `\cp_minimize_typ{*min_std*,min_cg,min_diis}`
+
+  Minimization type, steepest descent, conjugate gradient or DIIS.
+
+* `\cp_mass_tau_def{25}`
+
+  CP fictitious dynamics time scale in femtoseconds.
+
+* `\cp_energy_cut_def{2}`
+
+  Plane wave expansion cutoff $E_g<=\hbar^2g^2/2m_e$
+
+* `\cp_mass_cut_def{2}`
+
+  Renormalize CP masses for $E_g<=\hbar^2g^2/2m_e$ Rhydberg.
+
+* `\cp_fict_KE{1000}`
+
+  Energy give to the plane waves to create the Born-Oppenheimer surface with
+  there fake dynamics
+
+* `\cp_ptens{on,*off*}`
+
+  Evaluate the pressure tensor. 
+
+* `\cp_init_orthog{on,*off*}`
+
+  Orthogonalize the states at the start.
+
+* `\cp_orth_meth{*gram_schmidt*,lowdin}`
+
+  Orthogonalize using Gram-Schmidt or Lowdin.
+
+* `\cp_restart_type{*gen_wave*,initial,restart_pos,restart_posvel,restart_all}`
+
+  Start the run by generating sum guess to the states, ...
+
+* `\cp_para_typ{hybrid,*full_g*}
+
+  Parallelize the g-vectors or use a hybrid state/g-vector scheme.
+
+
+## `~sim_pimd_def`
+
+`\path_int_beads{1}`
+
+Number of path integral beads.
+
+`\path_int_md_typ{staging,centroid}`
+
+Path integral molecular dynamics type, staging or centroid/normal mode.
+Staging gives the fastest equilibration.
+
+`\path_int_gamma_adb{1}`
+
+Path integral molecular dynamics type adiabaticity parameter. Employed with the
+centroid option to give approx. to quantum dynamics.
+
+`\respa_steps_pimd{1}`
+
+Path integral bead respa steps.
+
+`\initial_spread_size{1}`
+
+In growing cyclic initial paths, what is the how large do you want their
+diameter or spread in Angstroms.
+
+`\initial_spread_opt{on,*off*}`
+
+Do you want initial paths grown for you?
