@@ -4,7 +4,8 @@
 * [Path Integral Molecular Dynamics](wiki/Path-Integral-Molecular-Dynamics)
 * [User's Guide to PME](wiki/User's-Guide-to-PME)
 * [Empirical Force Fields](wiki/Empirical-Force-Fields)
-* [Simulation Keyword Dictionary](wiki/Simulation-Keyword-Dictionary)
+* [Input File](wiki/Input-File)
+* [Topology and Force Field](wiki/Topology-and-Force-Field)
 
 ## Developer Documentation
 
