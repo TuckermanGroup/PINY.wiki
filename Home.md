@@ -9,6 +9,7 @@
 
 ## Developer Documentation
 
+* [Contributing Code](wiki/Contributing-Code)
 * [Performance Measurement](wiki/Performance-Measurement)
 
 
