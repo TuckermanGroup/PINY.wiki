@@ -10,3 +10,12 @@
 ## Developer Documentation
 
 * [Performance Measurement](wiki/Performance-Measurement)
+
+
+## Maintaining the documentation on the GitHub Wiki
+
+Both the user and developer documentation (what you are currently reading) is maintained in the Github Wiki of the repository. It can be found at:
+
+https://github.com/TuckermanGroup/PINY/wiki
+
+The wiki can be edited either on the GitHub web or cloned as a Git repository. Look for the address in the lower right corner of the web page. The wiki is simply a bunch of text files with [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown) formatting, which means you can easily edit it using your favorite text editor. Just commit the changes to make them appear online.
