@@ -6,6 +6,7 @@
 * [Empirical Force Fields](wiki/Empirical-Force-Fields)
 * [Input File](wiki/Input-File)
 * [Topology and Force Field](wiki/Topology-and-Force-Field)
+* [CPMD Annealing protocol](wiki/CPMD-Annealing-protocol)
 
 ## Developer documentation
 
