@@ -1,4 +1,4 @@
-# The protocol how to set up the initial stage of the CPMD run
+The protocol how to set up the initial stage of the CPMD run.
 
 1. run with dt=0.0125 for 10 steps
    * rescaling CP velocities every step.
