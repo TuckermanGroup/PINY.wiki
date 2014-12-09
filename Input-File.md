@@ -71,7 +71,7 @@ the file `~sim_write_def[\sim_name_def\{sim_input.out}]`.
 
 * `\pressure{0}`
 
-  Pressure of system. Only used for simulations in the NPT ensembles.
+  Pressure of system in bar. Only used for simulations in the NPT ensembles.
 
 * `\num_proc_tot{1}`
 
