@@ -14,4 +14,4 @@ Pick a suitable subdirectory of `compile` as a template and make a copy. Edit th
 
 ## Python interface
 
-If you want to use the Python interface, you will need to build PINY as a shared library. Do that using `make libpiny`, with otherwise identical settings. Make sure you leave in the `-fPIC` option (or the corresponding setting of your compiler) to enable to linking of a shared library.
+If you want to use the Python interface, you will need to build PINY as a shared library. Do that using `make libpiny`, with otherwise identical settings. Make sure you leave in the `-fPIC` option (or the corresponding setting of your compiler) to enable the linking of a shared library.
