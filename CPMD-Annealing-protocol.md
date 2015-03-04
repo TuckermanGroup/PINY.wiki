@@ -1,3 +1,5 @@
+**Note:** This is taken verbatim from the original text document in the source tree, I only added Markdown formatting.
+
 The protocol how to set up the initial stage of the CPMD run.
 
 1. run with dt=0.0125 for 10 steps
