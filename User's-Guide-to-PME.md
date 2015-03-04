@@ -1,3 +1,5 @@
+**Note:** This is taken verbatim from the original text document in the source tree, I only added Markdown formatting.
+
 ## Intro ##
 
 The particle mesh ewald method (PME) generates an approximation to the 
